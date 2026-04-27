@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.navigationapp-debug-47:/layout_fragment_second.xml.flat",
+        "source": "com.example.navigationapp-main-49:/layout/fragment_second.xml"
+    },
+    {
+        "merged": "com.example.navigationapp-debug-47:/layout_activity_main.xml.flat",
+        "source": "com.example.navigationapp-main-49:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.navigationapp-debug-47:/layout_fragment_first.xml.flat",
+        "source": "com.example.navigationapp-main-49:/layout/fragment_first.xml"
+    }
+]

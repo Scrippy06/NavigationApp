@@ -1,0 +1,51 @@
+com.example.navigationapp-jetified-activity-ktx-1.8.0-0 C:\Users\nikto\.gradle\caches\9.2.1\transforms\0923eb110b8ca525666a882660b22f53\workspace\transformed\jetified-activity-ktx-1.8.0\res
+com.example.navigationapp-jetified-lifecycle-viewmodel-ktx-2.6.2-1 C:\Users\nikto\.gradle\caches\9.2.1\transforms\1b8c10332bd7d5d89fd993ed4a0e2a54\workspace\transformed\jetified-lifecycle-viewmodel-ktx-2.6.2\res
+com.example.navigationapp-jetified-appcompat-resources-1.6.1-2 C:\Users\nikto\.gradle\caches\9.2.1\transforms\25adbfa2892617245ae23a000e28e387\workspace\transformed\jetified-appcompat-resources-1.6.1\res
+com.example.navigationapp-jetified-lifecycle-process-2.6.2-3 C:\Users\nikto\.gradle\caches\9.2.1\transforms\28956fe28facb10f1ba9ba22dd9a1015\workspace\transformed\jetified-lifecycle-process-2.6.2\res
+com.example.navigationapp-material-1.10.0-4 C:\Users\nikto\.gradle\caches\9.2.1\transforms\2aa069eae94e1e01d7ed1c026d67e275\workspace\transformed\material-1.10.0\res
+com.example.navigationapp-slidingpanelayout-1.2.0-5 C:\Users\nikto\.gradle\caches\9.2.1\transforms\2cab68d89dad8c8a6ce47a1c3d0fc0f3\workspace\transformed\slidingpanelayout-1.2.0\res
+com.example.navigationapp-jetified-annotation-experimental-1.3.0-6 C:\Users\nikto\.gradle\caches\9.2.1\transforms\39315c4eb23d2ad884a781674719af9f\workspace\transformed\jetified-annotation-experimental-1.3.0\res
+com.example.navigationapp-appcompat-1.6.1-7 C:\Users\nikto\.gradle\caches\9.2.1\transforms\3de327505ac53bbe86ebdb26d7cece77\workspace\transformed\appcompat-1.6.1\res
+com.example.navigationapp-navigation-ui-2.7.7-8 C:\Users\nikto\.gradle\caches\9.2.1\transforms\46506fef4db7350ab3c610bd9b8dbf7a\workspace\transformed\navigation-ui-2.7.7\res
+com.example.navigationapp-jetified-window-1.0.0-9 C:\Users\nikto\.gradle\caches\9.2.1\transforms\49d085feb672cc0c069c4db7bb6bb2ff\workspace\transformed\jetified-window-1.0.0\res
+com.example.navigationapp-jetified-emoji2-views-helper-1.2.0-10 C:\Users\nikto\.gradle\caches\9.2.1\transforms\4c28ef7e04c6c8cdcee4acd46062ad18\workspace\transformed\jetified-emoji2-views-helper-1.2.0\res
+com.example.navigationapp-jetified-lifecycle-viewmodel-savedstate-2.6.2-11 C:\Users\nikto\.gradle\caches\9.2.1\transforms\572986eb2488104e61844ab4c898d326\workspace\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\res
+com.example.navigationapp-jetified-emoji2-1.2.0-12 C:\Users\nikto\.gradle\caches\9.2.1\transforms\57d89081640d41d6ee5ebcb76ba91774\workspace\transformed\jetified-emoji2-1.2.0\res
+com.example.navigationapp-constraintlayout-2.0.1-13 C:\Users\nikto\.gradle\caches\9.2.1\transforms\6a39796c9cb115d423b4b1b22b133cfd\workspace\transformed\constraintlayout-2.0.1\res
+com.example.navigationapp-jetified-core-ktx-1.12.0-14 C:\Users\nikto\.gradle\caches\9.2.1\transforms\704b89b7fe47125fb45584f1d13d6082\workspace\transformed\jetified-core-ktx-1.12.0\res
+com.example.navigationapp-core-runtime-2.2.0-15 C:\Users\nikto\.gradle\caches\9.2.1\transforms\72a0fb13c865669c5e607be9ae5468fd\workspace\transformed\core-runtime-2.2.0\res
+com.example.navigationapp-jetified-activity-1.8.0-16 C:\Users\nikto\.gradle\caches\9.2.1\transforms\761da3280f6256c927978e9aafeaace9\workspace\transformed\jetified-activity-1.8.0\res
+com.example.navigationapp-lifecycle-livedata-2.6.2-17 C:\Users\nikto\.gradle\caches\9.2.1\transforms\82ef5f6ec173137d832587933e3fbc0b\workspace\transformed\lifecycle-livedata-2.6.2\res
+com.example.navigationapp-jetified-fragment-ktx-1.6.2-18 C:\Users\nikto\.gradle\caches\9.2.1\transforms\87c4e2001a41d93adf74eefee1e03f59\workspace\transformed\jetified-fragment-ktx-1.6.2\res
+com.example.navigationapp-coordinatorlayout-1.1.0-19 C:\Users\nikto\.gradle\caches\9.2.1\transforms\8a75c257bab070d1c9fdebbd4db0bafd\workspace\transformed\coordinatorlayout-1.1.0\res
+com.example.navigationapp-lifecycle-livedata-core-2.6.2-20 C:\Users\nikto\.gradle\caches\9.2.1\transforms\8d2baec667de0812672c24c7a9ea56d6\workspace\transformed\lifecycle-livedata-core-2.6.2\res
+com.example.navigationapp-drawerlayout-1.1.1-21 C:\Users\nikto\.gradle\caches\9.2.1\transforms\917d932e031782dba8331c2cc48cf24e\workspace\transformed\drawerlayout-1.1.1\res
+com.example.navigationapp-cardview-1.0.0-22 C:\Users\nikto\.gradle\caches\9.2.1\transforms\9653f6611974b1620d7f581066da3c94\workspace\transformed\cardview-1.0.0\res
+com.example.navigationapp-jetified-lifecycle-runtime-ktx-2.6.2-23 C:\Users\nikto\.gradle\caches\9.2.1\transforms\96847952b4fc9dc51f05b9d388d30111\workspace\transformed\jetified-lifecycle-runtime-ktx-2.6.2\res
+com.example.navigationapp-core-1.12.0-24 C:\Users\nikto\.gradle\caches\9.2.1\transforms\9c45b6825824ed2fd45e1e89c9f51f96\workspace\transformed\core-1.12.0\res
+com.example.navigationapp-navigation-fragment-ktx-2.7.7-25 C:\Users\nikto\.gradle\caches\9.2.1\transforms\9f0d7fb531a95ed96bc6ce8e09555782\workspace\transformed\navigation-fragment-ktx-2.7.7\res
+com.example.navigationapp-jetified-profileinstaller-1.3.0-26 C:\Users\nikto\.gradle\caches\9.2.1\transforms\a607bd8b578721e2ff27f80f2fb7d4ec\workspace\transformed\jetified-profileinstaller-1.3.0\res
+com.example.navigationapp-jetified-viewpager2-1.0.0-27 C:\Users\nikto\.gradle\caches\9.2.1\transforms\b3c1b38ae0152f7bbe57a71b6db6be84\workspace\transformed\jetified-viewpager2-1.0.0\res
+com.example.navigationapp-navigation-runtime-ktx-2.7.7-28 C:\Users\nikto\.gradle\caches\9.2.1\transforms\b3c3cced61c75044da7773b3f3cb369d\workspace\transformed\navigation-runtime-ktx-2.7.7\res
+com.example.navigationapp-navigation-fragment-2.7.7-29 C:\Users\nikto\.gradle\caches\9.2.1\transforms\b5bbdee9a2d988826f9a9678dbb26647\workspace\transformed\navigation-fragment-2.7.7\res
+com.example.navigationapp-jetified-lifecycle-livedata-core-ktx-2.6.2-30 C:\Users\nikto\.gradle\caches\9.2.1\transforms\b7a2dd26f97f195c93993b9a2e2e5b13\workspace\transformed\jetified-lifecycle-livedata-core-ktx-2.6.2\res
+com.example.navigationapp-recyclerview-1.1.0-31 C:\Users\nikto\.gradle\caches\9.2.1\transforms\b926c5526775b6ef12b92371d5f7f666\workspace\transformed\recyclerview-1.1.0\res
+com.example.navigationapp-jetified-savedstate-1.2.1-32 C:\Users\nikto\.gradle\caches\9.2.1\transforms\bea635a8cea66c88fac205af5f18cb06\workspace\transformed\jetified-savedstate-1.2.1\res
+com.example.navigationapp-navigation-common-ktx-2.7.7-33 C:\Users\nikto\.gradle\caches\9.2.1\transforms\c008be0ea340ae92c5225aecccdf454e\workspace\transformed\navigation-common-ktx-2.7.7\res
+com.example.navigationapp-jetified-startup-runtime-1.1.1-34 C:\Users\nikto\.gradle\caches\9.2.1\transforms\c0dfa33a04aebfc07f25b2d57d3a72a3\workspace\transformed\jetified-startup-runtime-1.1.1\res
+com.example.navigationapp-lifecycle-runtime-2.6.2-35 C:\Users\nikto\.gradle\caches\9.2.1\transforms\d5903ae22151862a6291ee4c2dcce01a\workspace\transformed\lifecycle-runtime-2.6.2\res
+com.example.navigationapp-jetified-savedstate-ktx-1.2.1-36 C:\Users\nikto\.gradle\caches\9.2.1\transforms\d7e44c3145ecd8a3b52daf9a3a04f59d\workspace\transformed\jetified-savedstate-ktx-1.2.1\res
+com.example.navigationapp-fragment-1.6.2-37 C:\Users\nikto\.gradle\caches\9.2.1\transforms\dded9ba721f9f788bf43c5568f499b17\workspace\transformed\fragment-1.6.2\res
+com.example.navigationapp-navigation-runtime-2.7.7-38 C:\Users\nikto\.gradle\caches\9.2.1\transforms\e05109cd0110379b41ffc34d2c48a133\workspace\transformed\navigation-runtime-2.7.7\res
+com.example.navigationapp-navigation-ui-ktx-2.7.7-39 C:\Users\nikto\.gradle\caches\9.2.1\transforms\e0cc33840017b9414a9438b4ea0fb51f\workspace\transformed\navigation-ui-ktx-2.7.7\res
+com.example.navigationapp-transition-1.4.1-40 C:\Users\nikto\.gradle\caches\9.2.1\transforms\e1774d942555685c74237e6e41761803\workspace\transformed\transition-1.4.1\res
+com.example.navigationapp-lifecycle-viewmodel-2.6.2-41 C:\Users\nikto\.gradle\caches\9.2.1\transforms\e1b4c8e7c22f705f31c713e9c56f9e21\workspace\transformed\lifecycle-viewmodel-2.6.2\res
+com.example.navigationapp-navigation-common-2.7.7-42 C:\Users\nikto\.gradle\caches\9.2.1\transforms\e958c593d4ba7c4574c508a76cb83101\workspace\transformed\navigation-common-2.7.7\res
+com.example.navigationapp-pngs-43 C:\Users\nikto\OneDrive\Рабочий стол\Android projects\NavigationApp\build\generated\res\pngs\debug
+com.example.navigationapp-resValues-44 C:\Users\nikto\OneDrive\Рабочий стол\Android projects\NavigationApp\build\generated\res\resValues\debug
+com.example.navigationapp-updated_navigation_xml-45 C:\Users\nikto\OneDrive\Рабочий стол\Android projects\NavigationApp\build\generated\updated_navigation_xml\debug
+com.example.navigationapp-packageDebugResources-46 C:\Users\nikto\OneDrive\Рабочий стол\Android projects\NavigationApp\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.navigationapp-packageDebugResources-47 C:\Users\nikto\OneDrive\Рабочий стол\Android projects\NavigationApp\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.navigationapp-debug-48 C:\Users\nikto\OneDrive\Рабочий стол\Android projects\NavigationApp\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.navigationapp-debug-49 C:\Users\nikto\OneDrive\Рабочий стол\Android projects\NavigationApp\src\debug\res
+com.example.navigationapp-main-50 C:\Users\nikto\OneDrive\Рабочий стол\Android projects\NavigationApp\src\main\res
